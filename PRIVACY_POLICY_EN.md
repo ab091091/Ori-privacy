@@ -1,8 +1,10 @@
 # Ori Privacy Policy
 
-Effective date: September 17, 2026
+Effective date: September 30, 2026
 
 Ori is an offline-first app for pet care, pet health, training, and reminder tracking. It is designed so that data created by the user primarily stays on the user's own device, with the user deciding when to back up, export, or share it.
+
+In this policy, the **Ori developer** is **SenBNS**.
 
 ## Data Covered by This Policy
 
@@ -17,19 +19,19 @@ Ori lets users enter or create:
 
 This information is used for in-app record keeping, search/history, pet-health trends and data-based insights, local reminders, health reports, backup, restore, and export actions initiated by the user.
 
-## Whether the Publisher Collects or Shares Data
+## Whether the Developer Collects or Shares Data
 
 The current version of Ori:
 
 - Does not require an Ori account or sign-in.
 - Does not operate an Ori cloud-sync, analytics, advertising, care-data, or pet-health-data backend.
-- Does not proactively send pet, care, health, training, reminder, or photo-attachment data to the Ori publisher.
+- Except when the user actively sends an exported file to a third-party destination they choose through operating-system file or share flows, Ori does not transmit pet, care, health, training, reminder, or photo-attachment data to SenBNS or other third-party servers.
 - Does not use advertising or cross-app tracking.
-- Does not proactively sell or provide user data to third parties.
+- Does not sell user data or provide it to third parties for advertising or data-broker purposes.
 
-This means that although Ori processes user-created care data locally on the device, the current publisher does not collect that primary care data onto its own servers.
+This means that although Ori processes user-created care data locally on the device, SenBNS does not collect that primary care data onto servers it controls.
 
-If a future release adds accounts, cloud sync, analytics, crash reporting, advertising, or another feature that sends data to the publisher or a third party, this policy and the relevant store disclosures will be updated before that release is published.
+If a future release adds accounts, cloud sync, analytics, crash reporting, advertising, or another feature that sends data to SenBNS or a third party, this policy and the relevant store disclosures will be updated before that release is published.
 
 ## Device Permissions and System Features
 
@@ -79,7 +81,7 @@ Ori does not proactively provide care data to third parties. When the user store
 
 ## Children's Privacy
 
-Ori is not designed specifically for children and does not operate a publisher-controlled server account system for collecting children's personal information. The publisher must still complete Google Play's Target audience declaration according to the actual intended audience.
+Ori is not designed specifically for children and does not operate a SenBNS-controlled server account system for collecting children's personal information. SenBNS will still complete Google Play's Target audience declaration according to the actual intended audience.
 
 ## Policy Updates
 
@@ -87,5 +89,6 @@ If Ori's features, permissions, third-party SDKs, or data-handling practices cha
 
 ## Contact and Public Policy URL
 
+- Developer: SenBNS
 - Contact email: oribignose@gmail.com
 - Privacy policy URL: https://ab091091.github.io/Ori-privacy/
