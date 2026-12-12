@@ -1,6 +1,6 @@
 # Ori Privacy Policy
 
-Effective date: December 10, 2026
+Effective date: December 12, 2026
 
 ## Contents
 
@@ -26,6 +26,7 @@ In this policy, the **Ori developer** is **SenBNS**.
 Ori lets users enter or create:
 
 - Pet profile information.
+- Pet and shared household expenses, including currency, payment date, category, linked veterinary visits, notes and receipt photos. The ledger stays on your device. Full backups include saved expenses and receipts. Expense CSV exports include the entries and notes in your selected scope.
 - Daily care records such as feeding, water, stool, walks, and weight.
 - Vaccines, deworming, medication, supplements, and dose history.
 - Veterinary visits, pet-health records, training sessions, reminders, and reminder completion history.
