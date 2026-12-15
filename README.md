@@ -4,6 +4,7 @@ Public privacy-policy site for the **Ori** app, published by **SenBNS**.
 
 - Traditional Chinese: `index.html`
 - English: `en/index.html`
+- Account deletion / 刪除帳號: https://ab091091.github.io/Ori-privacy/account-deletion.html
 - Public URL: https://ab091091.github.io/Ori-privacy/
 - Developer: SenBNS
 - Contact: oribignose@gmail.com
