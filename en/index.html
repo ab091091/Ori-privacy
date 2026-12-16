@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Ori Privacy Policy"><meta name="author" content="SenBNS">
+<meta name="description" content="Ori Privacy Policy · SenBNS"><meta name="author" content="SenBNS">
 <title>Ori Privacy Policy</title>
 <style>
 :root{color-scheme:light dark;--bg:#f8f4ed;--card:#fffdf8;--text:#2d261f;--muted:#74685c;--line:#e7dccd;--accent:#9b6a3d}
@@ -14,11 +14,11 @@ p,li{font-size:1rem}ul{padding-left:1.35em}.meta{color:var(--muted);margin-botto
 a{color:var(--accent);text-underline-offset:3px}.pill{display:inline-block;padding:7px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--card)}
 footer{color:var(--muted);font-size:.9rem;margin-top:2em;padding-top:1em;border-top:1px solid var(--line)}
 main{overflow-wrap:anywhere}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}h3{scroll-margin-top:1rem}a{color:#744722}@media(prefers-color-scheme:dark){a{color:#eab982}}
-</style>
+.nav{flex-wrap:wrap}.pill{font-size:.95rem}h2,h3{line-height:1.45} @media(max-width:520px){.card{padding:18px}main{padding:18px 10px}h1{font-size:1.6rem}.nav{justify-content:flex-start}}</style>
 </head>
-<body><main><div class="nav"><a class="pill" href="../">繁體中文</a></div><article class="card">
+<body><main><nav class="nav"><a class="pill" href="../index.html">繁體中文</a><a class="pill" href="terms.html">Plus terms</a><a class="pill" href="../account-deletion.html#english">Delete account</a></nav><article class="card">
 <h1 id="ori-privacy-policy">Ori Privacy Policy</h1>
-<p class="meta">Effective date: December 15, 2026</p>
+<p class="meta">Last revised on December 16, 2026</p>
 <p>You can take screenshots after unlocking Ori. When app lock is off, your recent apps screen may show app content. With app lock enabled, Ori requests that Android hide this preview. Its appearance depends on your device. Screenshots and screen sharing can reveal personal information.</p>
 <h2 id="contents">Contents</h2>
 <ul>
@@ -60,14 +60,20 @@ main{overflow-wrap:anywhere}a:focus-visible{outline:3px solid currentColor;outli
 <li>Does not use advertising or cross-app tracking.</li>
 <li>Does not sell user data or provide it to third parties for advertising or data-broker purposes.</li>
 </ul>
-<p>Ori does not upload local care records to Firebase without sync confirmation.</p>
+<p>Ori does not upload local care records to Firebase without sync or cloud backup confirmation.</p>
 <h3 id="optional-ori-account">Optional Ori account</h3>
-<p>This feature is available in builds that show Settings → Ori account. Guests can continue without signing in. When you choose Google sign-in, Google and Firebase Authentication process your email address, name, Google profile (which may include a photo URL), account identifiers, authentication credentials, IP address and client information for authentication, account management and abuse prevention. The device keeps your session and may refresh credentials automatically. Firebase stores your edited display name. Your selected avatar stays on this device. Signing in does not enable diagnostic reports or upload care records.</p>
+<p>This feature is available in builds that show Me → Ori account. Guests can continue without signing in. When you choose Google sign-in, Google and Firebase Authentication process your email address, name, Google profile (which may include a photo URL), account identifiers, authentication credentials, IP address and client information for authentication, account management and abuse prevention. The device keeps your session and may refresh credentials automatically. Firebase stores your edited display name. Your selected avatar stays on this device. Signing in does not enable diagnostic reports or upload care records.</p>
 <p>Linking records requires separate confirmation and stores your account identifier on this device. After signing out, you need the same account to reopen these records. Unlinking allows guests on this device to access them. Restoring a backup removes the link. Backups do not include sign-in credentials. Linking does not provide cloud backup. Unlink each device and keep an encrypted backup before deleting your account.</p>
+<h3 id="ori-plus-and-encrypted-cloud-backup">Ori Plus and encrypted cloud backup</h3>
+<p>When you sign in, Ori connects to Google Play to check plans and purchases. The Play Billing library may send technical logs to Google, such as connection or request results and information about the device model and system version. Google uses this information to diagnose problems with billing. These logs are separate from optional crash and performance reports.</p>
+<p>When you start a purchase or Ori verifies one, Firebase may generate an installation ID and process a messaging token, your IP address and the function name to handle the request. Ori does not use the token to send marketing notifications. You can keep using the offline diary as a guest without signing in.</p>
+
+<p>In builds offering Ori Plus, signing in queries Google Play for plans and purchases. Google Play processes payment. Our Firebase backend uses account identifiers, hashed identifiers, purchase tokens, plan, status and expiry to verify purchases, renewals and restored subscriptions. We store token hashes and do not store card numbers. Existing pet profiles remain editable after expiry. New shared care entries require an active plan from the family owner. Invited members share benefits only within the designated family.</p>
+<p>When you confirm upload, Ori encrypts the complete backup, including private photos, receipts and care data, on your device. Firebase Cloud Storage processes your account ID, file size, photo count, checksum and transfer information. Free accounts can upload up to 16 MiB with up to 10 photos across all pets. Receipts count only toward file size. Plus allows 128 MiB without a separate photo count limit. Only successful uploads replace the previous file. Older backups up to 256 MiB remain downloadable. On import, Ori optimizes local copies of daily, training and pet photos by default (target longest edge 2048 pixels). Medical and observation photos default to original quality. You can switch for each import. Receipts and previous attachments are unchanged. Your password stays on your device and is required to recover the data. Adding missing attachments requires separate confirmation. After expiry you can still download or delete your backup. Deleting your Ori account blocks access and schedules removal of the cloud backup and subscription links. Cloud backups are stored in Taiwan. After replacement or deletion, the previous encrypted file is retained for seven days and cannot be downloaded through Ori. For account deletion, this period starts when the backend deletes the file. Google manages its transaction records. Cancel renewal separately in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
 <h3 id="manual-and-automatic-sync-in-supported-member-builds">Manual and automatic sync in supported member builds</h3>
 <p>The production Cloud Firestore database for personal sync and Family is located in Taiwan (asia-east1).</p>
 <p>Only a signed-in user with a linked library can select Preview sync. Preview checks Firebase for existing records. After you select Sync now, Ori uses Google Cloud Firestore to store and merge pet profiles, daily care and expenses without visit links under your account ID. These records include dates, amounts and free-text notes. Avoid sensitive personal information in notes. Files, photos, receipts, visits and location are excluded. Sync does not provide end-to-end encryption. Keep a separate full encrypted backup.</p>
-<p>Sync is manual by default. After a successful manual sync, you can separately enable automatic sync on each device. Ori may then sync the same categories in the background about once an hour, including over mobile data when the app is closed. Offline work waits for a connection. Turn automatic sync off on the account screen. Signing out, switching accounts, unlinking and restoring a backup also turn it off. In-flight batches may finish. The device keeps your preference and last successful sync time outside portable backups.</p>
+<p>Sync is manual by default. After a successful manual sync, you can separately enable automatic sync on each device. Ori may then sync the same categories in the background about every six hours on Free or hourly on Plus, including over mobile data when the app is closed. Offline work waits for a connection. Turn automatic sync off on the account screen. Signing out, switching accounts, unlinking and restoring a backup also turn it off. In-flight batches may finish. The device keeps your preference and last successful sync time outside portable backups.</p>
 <p>Some batches may finish before an interruption. After deleting a synced care entry or expense without a visit link, you can confirm removal of its cloud copy under Deletions and recovery in your account. Until account deletion, a marker retains the account, record type, record ID, revision and time. Other devices stop uploading that record and ask before moving it to local recovery. Entries with files remain on the device. Recovery copies can include notes and amounts and stay on the device. Restoring creates a new record eligible for sync. Unlinking or restoring a backup clears local recovery copies.</p>
 <p>Removing a pet, unlinking or signing out does not automatically delete cloud copies. Linking again may bring remaining records back. Account deletion blocks new writes and removes synced records before deleting the sign-in account. Retry if interrupted or contact us. A marker with your account ID and deletion time remains to prevent writes from old sessions.</p>
 <p>According to <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, Firebase Authentication processes authentication data in the United States and keeps logged IP addresses for a few weeks. Other authentication information is kept until deletion is requested and removed from live and backup systems within 180 days thereafter.</p>
@@ -94,9 +100,9 @@ main{overflow-wrap:anywhere}a:focus-visible{outline:3px solid currentColor;outli
 <p>Ori keeps the primary pet-care database and private photos in app storage, usually until you delete the data, clear app storage or uninstall Ori. Copies saved or shared elsewhere may remain after you uninstall the app.</p>
 <p>Users can delete individual records or pets in the app. Related data is handled according to the app's data relationships when a pet is deleted.</p>
 <h3 id="delete-your-ori-account">Delete your Ori account</h3>
-<p><a href="https://ab091091.github.io/Ori-privacy/account-deletion.html">Request account deletion without the app</a></p>
+<p><a href="../account-deletion.html#english">Request account deletion without the app</a></p>
 <p>First resolve incoming invitations and leave each family. Owners must transfer ownership or disband the family first. Unlink each device and keep any encrypted backups you need. Deletion removes your personal synced data and individual record deletion markers. An account deletion marker remains to block writes from old sessions. The Family retention terms above apply to shared entries.</p>
-<p>If you created an Ori account, open Settings → Ori account, unlink your records, choose Delete Ori account and verify again with Google. This deletes your Ori sign-in account and profile. Your Google account, local care records and exported files remain. If you cannot use the app, email <a href="mailto:oribignose@gmail.com">oribignose@gmail.com</a> to request Ori account deletion. Include your sign-in email for verification. Do not send passwords, verification codes or care records.</p>
+<p>If you created an Ori account, open Me → Ori account, unlink your records, choose Delete Ori account and verify again with Google. This deletes your Ori sign-in account and profile. Your Google account, local care records and exported files remain. If you cannot use the app, email <a href="mailto:oribignose@gmail.com">oribignose@gmail.com</a> to request Ori account deletion. Include your sign-in email for verification. Do not send passwords, verification codes or care records.</p>
 <h2 id="system-backup-and-device-transfer">System Backup and Device Transfer</h2>
 <p>Where supported by the platform, Ori disables or excludes private app data from operating-system-managed backup:</p>
 <ul>
@@ -129,8 +135,8 @@ main{overflow-wrap:anywhere}a:focus-visible{outline:3px solid currentColor;outli
 <h2 id="contact-and-public-policy-url">Contact and Public Policy URL</h2>
 <ul>
 <li>Developer: SenBNS</li>
-<li>Contact email: <a href="mailto:oribignose@gmail.com">oribignose@gmail.com</a></li>
+<li>Contact email: oribignose@gmail.com</li>
 <li>Privacy policy URL: <a href="https://ab091091.github.io/Ori-privacy/">https://ab091091.github.io/Ori-privacy/</a></li>
 </ul>
-<footer>Ori · SenBNS · Privacy Policy</footer>
-</article></main></body></html>
+
+<footer>SenBNS · Ori Privacy Policy</footer></article></main></body></html>
