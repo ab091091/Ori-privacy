@@ -1,6 +1,6 @@
 # Ori Privacy Policy
 
-Last revised on December 21, 2026
+Last revised on December 22, 2026
 
 You can take screenshots after unlocking Ori. When app lock is off, your recent apps screen may show app content. With app lock enabled, Ori requests that Android hide this preview. Its appearance depends on your device. Screenshots and screen sharing can reveal personal information.
 
@@ -100,6 +100,10 @@ Reports may include exception messages, stack traces, startup and screen timings
 You can turn reporting off in the same place. Changes take full effect at the next cold start. Queued reports may still be sent. Turning off reporting does not recall data already sent. The choice stays on this installation and is excluded from backups. According to [Google’s Firebase privacy information](https://firebase.google.com/support/privacy), deletion from live and backup systems starts after 90 days for crash stack traces and related identifiers, 30 days for performance events associated with IP addresses and 60 days for installation-associated and de-identified performance data. Use the contact below for questions or deletion requests.
 
 ### Walks and friends in supported versions
+
+When you start a GPS walk, Ori first tries fused location from Google Play services, even if online maps are off. If the service is unavailable, a request fails or the signal is weak, Ori can also use Android's built-in location providers. When the estimated error exceeds 35 metres, Ori may briefly preview the point on this phone only. The walk feature does not save it to the route, count it toward distance, upload it or share it.
+
+Depending on your phone's [Location Accuracy setting](https://support.google.com/android/answer/15157297?hl=en), Google may collect wireless signal, sensor and location data to improve positioning. This device setting is separate from Ori's map and sharing controls. Starting a GPS walk does not turn on family or friend sharing. Continuous sharing that you authorize separately follows the settings described below.
 
 When you start a GPS walk and allow precise location, a foreground service records the phone's position even with the screen locked. Pausing or ending stops route recording. Separate continuous sharing may still use location. A timer and manual entries remain available. Precise routes, times, accuracy and distance are recorded locally. You can remove the route while keeping the summary. Uninstalling or changing devices can lose routes. Ordinary backups and personal sync retain their existing exercise scope. Street maps are off by default for guests and members. Selecting Open Google Maps initializes the Google Maps SDK. For private walks the SDK receives coordinates on the device to draw the route and endpoints. Friend maps use an authorized area or precise point with estimated error. The viewport may reveal your vicinity. Google receives the map area, IP address, device and app metadata, SDK identifier and crash diagnostics, and may collect interactions such as panning and zooming. Ori does not submit pet or friend identities, diary contents or route files to the map service. Hide the map or leave the screen to close it. Walk recording works offline. See [Google Maps terms](https://www.google.com/help/terms_maps/), [Google privacy policy](https://policies.google.com/privacy) and [SDK disclosure](https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure).
 
