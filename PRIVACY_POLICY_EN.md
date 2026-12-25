@@ -2,7 +2,7 @@
 
 > Starting with Ori 2.9.5 (33), the personal Walk page treats the base map and location preview separately. Ori 2.9.4 (32) keeps the choices described on December 24, 2026. In 2.9.3 (31) and earlier versions with maps, you must explicitly open the map for each view.
 
-Last revised on December 24, 2026
+Last revised on December 26, 2026
 
 You can take screenshots after unlocking Ori. When app lock is off, your recent apps screen may show app content. With app lock enabled, Ori requests that Android hide this preview. Its appearance depends on your device. Screenshots and screen sharing can reveal personal information.
 
@@ -111,7 +111,7 @@ From 2.9.4 (32), Ori remembers choices on this device separately for each profil
 
 Even without location preview, loading the base map sends map requests to Google. The map area and connection information may reveal your vicinity. Google uses IP addresses and request information to understand usage, a pseudonymous Maps SDK identifier to count daily users, and crash and diagnostic information to improve stability and services. You can revoke location permission in Android settings. To stop base map requests, turn the map off separately.
 
-Leaving the page, switching apps or locking the screen temporarily closes the map and stops preview. A normal exit preserves your choice. Turning off the personal map stops the map and preview immediately. Once saved, they stay off on future visits. If Ori cannot confirm that the change was saved, both stay off after restart. An unexpected exit during use may also require you to confirm turning them off. Retrying only saves the off setting. You must choose to turn them back on. This does not stop an active GPS walk or independent sharing. The timer alone does not track location. Friend and history maps still require separate choices.
+Leaving the page, switching apps or locking the screen pauses map display and stops preview. A normal exit preserves your choice. Turning off the personal map stops the map and preview immediately. Once saved, they stay off on future visits. If Ori cannot confirm that the change was saved, both stay off after restart. An unexpected exit during use may also require you to confirm turning them off. Retrying only saves the off setting. You must choose to turn them back on. This does not stop an active GPS walk or independent sharing. The timer alone does not track location. Friend and history maps still require separate choices.
 
 When you start a GPS walk, Ori first tries fused location from Google Play services, even if online maps are off. If the service is unavailable, a request fails or the signal is weak, Ori can also use Android's built-in location providers. When the estimated error exceeds 35 metres, Ori may briefly preview the point on this phone only. The walk feature does not save it to the route, count it toward distance, upload it or share it.
 
